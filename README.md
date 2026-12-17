@@ -4,7 +4,7 @@
 
 ## 🌐 Démo Interactive
 Vous pouvez visualiser et manipuler l'œuf en 3D directement dans votre navigateur :
-👉 [Cliquez ici pour ouvrir le visualiseur 3D](https://votre-nom-utilisateur.github.io/egg3d/glb/)
+👉 [Cliquez ici pour ouvrir le visualiseur 3D](https://olliwa-ifi.github.io/egg3d/glb/)
 
 
 reference : https://www.mathematische-basteleien.de/eggcurves.htm

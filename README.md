@@ -2,6 +2,11 @@
 ![Version](https://img.shields.io/badge/version-0.0.1-blue)
 ![Language](https://img.shields.io/badge/language-Python-orange)
 
+## 🌐 Démo Interactive
+Vous pouvez visualiser et manipuler l'œuf en 3D directement dans votre navigateur :
+👉 [Cliquez ici pour ouvrir le visualiseur 3D](https://votre-nom-utilisateur.github.io/egg3d/glb/)
+
+
 reference : https://www.mathematische-basteleien.de/eggcurves.htm
 
 ![Arthur Bouma](images/image.png)

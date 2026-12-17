@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualiseur Oeuf 3D</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; background-color: #f0f0f0; }
+        model-viewer { width: 100%; height: 80vh; background-color: #ddd; }
+        .controls { margin: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Visualisation de l'œuf 3D</h1>
+    
+    <div class="controls">
+        <label>Choisir la méthode :</label>
+        <select id="modelSelect" onchange="changeModel()">
+            <option value="oeuf_rz.glb">Méthode r(z)</option>
+            <option value="oeuf_polaire.glb">Méthode Polaire</option>
+        </select>
+    </div>
+
+    <!-- Le composant magique de Google pour la 3D -->
+    <model-viewer id="viewer" src="oeuf_rz.glb" 
+                  auto-rotate camera-controls 
+                  shadow-intensity="1" 
+                  environment-image="neutral">
+    </model-viewer>
+
+    <script>
+        function changeModel() {
+            const select = document.getElementById('modelSelect');
+            const viewer = document.getElementById('viewer');
+            viewer.src = select.value;
+        }
+    </script>
+
+    <!-- Importation du script model-viewer -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.3.0/model-viewer.min.js"></script>
+</body>
+</html>

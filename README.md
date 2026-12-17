@@ -1,5 +1,5 @@
 
-![Version](https://img.shields.io/badge/version-0.0.0-blue)
+![Version](https://img.shields.io/badge/version-0.0.1-blue)
 ![Language](https://img.shields.io/badge/language-Python-orange)
 
 reference : https://www.mathematische-basteleien.de/eggcurves.htm
